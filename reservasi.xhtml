@@ -1,0 +1,92 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Hotel Paradise - Reservation Form</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="header">
+        <h1>🏨 Hotel Paradise</h1>
+        <p class="subtitle">Experience Comfort &amp; Luxury</p>
+    </div>
+
+    <div class="form-box">
+        <h2>Reservation Form</h2>
+        <p class="description">Please fill in your details to reserve your room</p>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" />
+
+                <label for="gender">Gender</label>
+                <input type="text" id="gender" name="gender" />
+
+                <label for="email">Email Address</label>
+                <input type="text" id="email" name="email" />
+
+                <label for="telp">Telephone Number</label>
+                <input type="text" id="telp" name="telp" />
+            </fieldset>
+
+            <fieldset>
+                <legend>Room Reservation</legend>
+                <label for="reservation_name">Reservation Name</label>
+                <input type="text" id="reservation_name" name="reservation_name" />
+
+                <label for="booking_date">Booking Date</label>
+                <input type="text" id="booking_date" name="booking_date" placeholder="DD/MM/YYYY" />
+
+                <label for="room_type">Room Type</label>
+                <select id="room_type" name="room_type">
+                    <option value="deluxe">Deluxe</option>
+                    <option value="standard">Standard</option>
+                    <option value="suite">Suite</option>
+                </select>
+
+                <label for="bed_type">Bed Type</label>
+                <select id="bed_type" name="bed_type">
+                    <option value="single">Single Bed</option>
+                    <option value="double">Double Bed</option>
+                </select>
+
+                <label>Breakfast</label>
+                <div class="radio-group">
+                    <input type="radio" id="with" name="breakfast" value="with" />
+                    <label for="with">With Breakfast</label>
+                    <input type="radio" id="without" name="breakfast" value="without" />
+                    <label for="without">Without Breakfast</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Payment</legend>
+                <label for="checkin">Check-in Date</label>
+                <input type="text" id="checkin" name="checkin" placeholder="DD/MM/YYYY" />
+
+                <label for="checkout">Check-out Date</label>
+                <input type="text" id="checkout" name="checkout" placeholder="DD/MM/YYYY" />
+
+                <label for="payment">Payment Method</label>
+                <select id="payment" name="payment">
+                    <option value="cash">Cash</option>
+                    <option value="credit">Credit Card</option>
+                    <option value="transfer">Bank Transfer</option>
+                </select>
+            </fieldset>
+
+            <div class="button-wrap">
+                <input type="submit" value="Reserve Now" />
+            </div>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
